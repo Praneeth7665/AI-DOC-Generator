@@ -10,13 +10,13 @@ import { getFirestore } from "firebase/firestore";
 
 // Your Firebase config (from Firebase dashboard)
 const firebaseConfig = {
-  apiKey: "AIzaSyCVbacu_7PUSVB6zOh-stJohH4Ea-75cJQ",
-  authDomain: "my-doc-app-d787f.firebaseapp.com",
-  projectId: "my-doc-app-d787f",
-  storageBucket: "my-doc-app-d787f.firebasestorage.app",
-  messagingSenderId: "885664964442",
-  appId: "1:885664964442:web:62d894a22edfa057509d63",
-  measurementId: "G-7TC0T5PDWC"
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: "",
+  measurementId: ""
 };
 
 // Initialize Firebase
