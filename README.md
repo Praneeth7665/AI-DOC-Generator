@@ -245,9 +245,7 @@ MIT License - feel free to use for any purpose
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/jaswanth5464)
-- LinkedIn: [Your LinkedIn](www.linkedin.com/in/jaswanth-kanamrlapudi-a41197252)
-- Email: jaswanth5464@gmail.com
+- Email: praneethreddy7665@gmail.com
 
 ---
 
